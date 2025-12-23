@@ -46,7 +46,7 @@ Reusable widgets and centralized colors/strings.
 
 # Project Structure
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8bf2f40c-cbd7-4437-9837-37b73b554c6d" width="430" height="650" alt="Image" />
+  <img src="https://github.com/user-attachments/assets/8bf2f40c-cbd7-4437-9837-37b73b554c6d" width="430" height="750" alt="Image" />
 </p>
 
 
