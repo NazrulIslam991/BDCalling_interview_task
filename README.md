@@ -30,15 +30,16 @@ Reusable widgets and centralized colors/strings.
 
 # Screenshots
 <p align="center">
-<img src="https://github.com/user-attachments/assets/10d4c0cf-27b1-41c8-b9f6-bcef9823b2ff" width="200" height="150" />
-<img src="https://github.com/user-attachments/assets/7cfc2d5c-a013-4241-b4c5-26c1c4c6d8e9" width="200" height="150" />
-<img src="https://github.com/user-attachments/assets/23ab1c92-b5d5-4380-8815-e8aa90a3ffc8" width="200" height="150" />
-<img src="https://github.com/user-attachments/assets/28e2493c-71f0-4d24-9dae-02393b768ad8" width="200" height="150" />
+  <img src="https://github.com/user-attachments/assets/10d4c0cf-27b1-41c8-b9f6-bcef9823b2ff" width="200" height="4000" />
+  <img src="https://github.com/user-attachments/assets/7cfc2d5c-a013-4241-b4c5-26c1c4c6d8e9" width="200" height="400" />
+  <img src="https://github.com/user-attachments/assets/23ab1c92-b5d5-4380-8815-e8aa90a3ffc8" width="200" height="400" />
+  <img src="https://github.com/user-attachments/assets/28e2493c-71f0-4d24-9dae-02393b768ad8" width="200" height="400" />
+</p>
 
-<br><br>
-<img src="https://github.com/user-attachments/assets/01b93ec6-f3b3-4cd2-8bd0-2cc6d7dfb852" width="200" height="150" />
-<img src="https://github.com/user-attachments/assets/cf1997c7-880e-42b9-9f3c-39a4a896d7c4" width="200" height="150" />
-<img src="https://github.com/user-attachments/assets/c045e750-dde4-434d-99a6-310138578d05" width="200" height="150" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/01b93ec6-f3b3-4cd2-8bd0-2cc6d7dfb852" width="200" height="400" />
+  <img src="https://github.com/user-attachments/assets/cf1997c7-880e-42b9-9f3c-39a4a896d7c4" width="200" height="400" />
+  <img src="https://github.com/user-attachments/assets/c045e750-dde4-434d-99a6-310138578d05" width="200" height="400" />
 
 </p>
 
