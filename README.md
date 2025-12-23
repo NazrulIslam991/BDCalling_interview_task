@@ -30,7 +30,7 @@ Reusable widgets and centralized colors/strings.
 
 # Screenshots
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/10d4c0cf-27b1-41c8-b9f6-bcef9823b2ff" width="200" height="4000" />
+  <img src="https://github.com/user-attachments/assets/10d4c0cf-27b1-41c8-b9f6-bcef9823b2ff" width="200" height="400" />
   <img src="https://github.com/user-attachments/assets/7cfc2d5c-a013-4241-b4c5-26c1c4c6d8e9" width="200" height="400" />
   <img src="https://github.com/user-attachments/assets/23ab1c92-b5d5-4380-8815-e8aa90a3ffc8" width="200" height="400" />
   <img src="https://github.com/user-attachments/assets/28e2493c-71f0-4d24-9dae-02393b768ad8" width="200" height="400" />
@@ -45,51 +45,10 @@ Reusable widgets and centralized colors/strings.
 
 
 # Project Structure
-lib/
-│
-├── common_widgets/
-│ ├── custom_title_subtitle.dart
-│ ├── primary_button.dart
-│ └── secondary_button.dart
-│
-├── constants/
-│ ├── app_colors.dart
-│ └── app_strings.dart
-│
-├── features/
-│ ├── onboarding/
-│ │ ├── controller/
-│ │ │ └── on_boarding_controller.dart
-│ │ ├── model/
-│ │ │ └── onboarding_model.dart
-│ │ ├── screens/
-│ │ │ └── onboarding_page.dart
-│ │ └── widgets/
-│ │    ├── onboarding_item_view.dart
-│ │    └── page_indicator.dart
-│ │
-│ ├── location/
-│ │ ├── controller/
-│ │ │ └── location_controller.dart
-│ │ └── screens/
-│ │   └── location_access_page.dart
-│ │
-│ └── home/
-│ ├── controllers/
-│ │ └── alarm_controller.dart
-│ └── screens/
-│   └── home.dart
-│
-├── helpers/
-│ ├── responsive.dart
-│ └── sharedpreferences_helper/
-│   └── alarm_storage.dart
-│
-├── network/
-│ └── routes.dart
-│
-├── onboarding_app.dart
-└── main.dart
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8bf2f40c-cbd7-4437-9837-37b73b554c6d" width="430" height="500" alt="Image" />
+</p>
+
 
 
 ---
